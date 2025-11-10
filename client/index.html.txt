@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>LAS - الكشافة الجوية الليبية</title>
+</head>
+<body>
+    <h1>مرحبا بك في LAS - الكشافة الجوية الليبية</h1>
+    <p>تسجيل دخول للقائد أو العريف</p>
+</body>
+</html>
